@@ -1,0 +1,15 @@
+{
+  "id": "/painel/",
+  "name": "Minhas Finanças",
+  "short_name": "Finanças",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f4f8",
+  "theme_color": "#f3f4f8",
+  "icons": [
+    { "src": "icone.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icone-cheio.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
